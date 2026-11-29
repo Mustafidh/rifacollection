@@ -1,0 +1,282 @@
+:root {
+  --bs-primary: #0089A7;   /* Ungu */
+  --bs-secondary: #95a5a6; /* Abu-abu muda */
+  --bs-success: #27ae60;   /* Hijau */
+  --bs-danger: #e74c3c;    /* Merah */
+  --bs-warning: #f39c12;   /* Kuning */
+  --bs-info: #3498db;      /* Biru muda */
+  --bs-light: #f8f9fa;
+  --bs-dark: #2c3e50;
+}
+
+
+html, body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.fade-in {
+  animation: fadeIn 0.8s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px) scale(0.98);
+    filter: blur(2px);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(2px) scale(1.02);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.fade-out {
+  animation: fadeOut 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-15px) scale(0.97);
+    filter: blur(2px);
+  }
+}
+
+.warna-utama {
+    color: var(--bs-primary);
+  }
+
+.btn-primary{
+    background-color: var(--bs-primary);
+    color: #fff;
+    border-color: var(--bs-primary);
+  }
+
+.btn-primary:hover {
+    background-color: #fff;
+    color: var(--bs-primary);
+    border-color: #006f85;
+  }
+
+.btn-outline-primary {
+    color: var(--bs-primary);
+    border-color: var(--bs-primary);
+  }
+
+.btn-outline-primary:hover {
+    background-color: var(--bs-primary);
+    color: #fff;
+    border-color: var(--bs-primary);
+  }
+
+.nav-link-custom {
+    color: var(--bs-primary);
+  }
+
+  .nav-link-custom:hover {
+    color: var(--bs-primary);
+  }
+
+  .border-primary {
+    border-color: var(--bs-primary) !important;
+  }
+
+/* MENU LINK */
+.sidebar .nav-link{
+    color:#cfcfcf;
+    border-radius:10px;
+    padding:10px 14px;
+    font-size:14px;
+    letter-spacing:.3px;
+    transition:all .2s ease;
+}
+
+/* ICON */
+.sidebar .nav-link i{
+    font-size:16px;
+    opacity:.8;
+}
+
+/* HOVER EFFECT */
+.sidebar .nav-link:hover{
+    background:#1a1a1a;
+    color:#ffffff;
+    transform:translateX(3px);
+}
+
+/* ACTIVE MENU */
+.sidebar .nav-link.active{
+    background:#ffffff;
+    color:#000000;
+    font-weight:600;
+}
+
+/* ICON ACTIVE */
+.sidebar .nav-link.active i{
+    color:#000;
+}
+
+/* LOGOUT BUTTON */
+.sidebar .btn-outline-light{
+    border-color:#3a3a3a;
+    color:#dcdcdc;
+}
+
+.sidebar .btn-outline-light:hover{
+    background:#ffffff;
+    color:#000;
+    border-color:#ffffff;
+}
+
+/* ===== WRAPPER ===== */
+.app-wrapper{
+    min-height:100vh;
+}
+
+/* ===== CARD CONTAINER ===== */
+.app-card{
+    border-radius:14px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    border: 1px solid #eaeaea;
+    overflow:hidden;
+}
+
+/* ===== TABEL ===== */
+.app-table{
+    width:100%;
+    border-collapse:separate;
+    border-spacing:0;
+    font-size:14px;
+    color:#e6e6e6;
+}
+
+/* HEADER */
+.app-table thead{
+    background:#1f1f1f;
+}
+
+.app-table th{
+    font-weight:600;
+    text-transform:uppercase;
+    font-size:12px;
+    letter-spacing:.5px;
+    padding:16px;
+    color:#bfbfbf;
+}
+
+/* BODY */
+.app-table td{
+    padding:16px;
+    border-bottom:1px solid #232323;
+    vertical-align:middle;
+}
+
+/* ROW HOVER */
+.app-table tbody tr{
+    transition:all .2s ease;
+}
+
+.app-table tbody tr:hover{
+    background:#202020;
+}
+
+/* GAMBAR PRODUK */
+.app-table img{
+    border-radius:8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    border: 1px solid #eaeaea;
+    padding:3px;
+    background:#111;
+}
+
+/* ===== SEARCH INPUT ===== */
+.search-orders{
+    background:#fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+border: 1px solid #eaeaea;
+    color:#e5e5e5;
+    border-radius:8px;
+    padding:8px 12px;
+}
+
+.search-orders:focus{
+    background:#fff;
+    border-color:#555;
+    box-shadow:none;
+    color:#202020;
+}
+
+/* ===== BUTTON TAMBAH / SEARCH ===== */
+.app-btn-secondary{
+    background:#ffffff;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+    border: 1px solid #eaeaea;
+    color:#000;
+    border-radius:8px;
+    font-weight:500;
+    padding:7px 16px;
+    transition:all .2s ease;
+}
+
+.app-btn-secondary:hover{
+    background:#e8e8e8;
+}
+
+/* ===== BUTTON EDIT ===== */
+.btn-warning{
+    background:#2c2c2c;
+    border: 1px solid #eaeaea;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+    color:#fff !important;
+    border-radius:7px;
+}
+
+.btn-warning:hover{
+    background:#3b3b3b;
+    border: 1px solid #eaeaea;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+}
+
+/* ===== BUTTON HAPUS ===== */
+.btn-danger{
+    background:#ffffff;
+    color:#000 !important;
+    border: 1px solid #eaeaea;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+    border-radius:7px;
+}
+
+.btn-danger:hover{
+    background:#e6e6e6;
+    border: 1px solid #eaeaea;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+}
+
+/* ===== PAGINATION ===== */
+.pagination{
+    margin-top:15px;
+}
+
+.pagination a,
+.pagination span{
+    background:#181818;
+    border:1px solid #2a2a2a;
+    color:#e5e5e5;
+    padding:6px 12px;
+    border-radius:6px;
+    margin-right:4px;
+}
+
+.pagination a:hover{
+    background:#fff;
+    color:#000;
+}
