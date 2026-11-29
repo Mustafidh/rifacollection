@@ -1,71 +1,50 @@
-###################
-What is CodeIgniter
-###################
+**Rifa Collection - Sistem Web Penyewaan Busana Adat dengan Rekomendasi Algoritma Apriori**
 
-CodeIgniter is an Application Development Framework - a toolkit - for people
-who build web sites using PHP. Its goal is to enable you to develop projects
-much faster than you could if you were writing code from scratch, by providing
-a rich set of libraries for commonly needed tasks, as well as a simple
-interface and logical structure to access these libraries. CodeIgniter lets
-you creatively focus on your project by minimizing the amount of code needed
-for a given task.
+Aplikasi web penyewaan busana adat untuk **Rifa Collection** yang mendigitalisasi pencatatan transaksi sekaligus menghadirkan sistem rekomendasi produk adaptif pada fitur keranjang belanja menggunakan **Algoritma Apriori** (*Association Rule Mining*).
 
-*******************
-Release Information
-*******************
+**Latar Belakang & Tujuan**
 
-This repo contains in-development code for future releases. To download the
-latest stable release please visit the `CodeIgniter Downloads
-<https://codeigniter.com/download>`_ page.
+Pencatatan transaksi penyewaan busana adat yang masih dilakukan secara manual membuat riwayat transaksi belum termanfaatkan secara optimal. Aplikasi ini dibangun untuk:
+* Mendigitalisasi pengelolaan data produk, inventaris, dan transaksi penyewaan.
+* Menganalisis pola kombinasi item busana adat yang sering disewa bersamaan menggunakan **Algoritma Apriori**.
+* Memberikan rekomendasi item pelengkap secara otomatis pada halaman keranjang belanja pengguna.
 
-**************************
-Changelog and New Features
-**************************
+**Fitur Utama**
 
-You can find a list of all changes for each release in the `user
-guide change log <https://github.com/bcit-ci/CodeIgniter/blob/develop/user_guide_src/source/changelog.rst>`_.
+* **Katalog & Penyewaan Busana Adat:** Menampilkan koleksi busana adat lengkap beserta detail produk dan manajemen keranjang belanja.
+* **Rekomendasi Produk Adaptif (Apriori):** Menampilkan rekomendasi pasangan item yang relevan di fitur keranjang berdasarkan pola asosiasi riwayat transaksi (*Support* & *Confidence*).
+* **Manajemen Transaksi & Data (Admin):** Pengelolaan katalog produk, pencatatan transaksi penyewaan secara digital, serta pemrosesan aturan asosiasi Apriori.
 
-*******************
-Server Requirements
-*******************
+**Teknologi yang Digunakan**
 
-PHP version 5.6 or newer is recommended.
+* **Backend & Framework:** PHP, CodeIgniter 3 (Arsitektur MVC)
+* **Frontend:** Bootstrap 5, JavaScript
+* **Database:** MySQL
+* **Metode & Algoritma:** Data Mining (KDD), Algoritma Apriori, SDLC Waterfall
 
-It should work on 5.3.7 as well, but we strongly advise you NOT to run
-such old versions of PHP, because of potential security and performance
-issues, as well as missing features.
+**Ringkasan Hasil Pengujian & Analisis**
 
-************
-Installation
-************
+* **Dataset:** 108 data transaksi penyewaan historis (86 data *training* dan 22 data *testing*).
+* **Pola Kombinasi Teratas:**
+  1. **Jarik & Blangkon** (muncul sebanyak 6 kali dalam rekomendasi).
+  2. **Lurik & Kebaya** (muncul sebanyak 3 kali dalam rekomendasi).
+* **Pengujian Sistem:** Seluruh fitur pada sisi admin maupun pengguna dinyatakan **valid dan berjalan sesuai kebutuhan** berdasarkan hasil *Black Box Testing*.
 
-Please see the `installation section <https://codeigniter.com/userguide3/installation/index.html>`_
-of the CodeIgniter User Guide.
+**Cara Menjalankan Demo (Lokal)**
 
-*******
-License
-*******
+1. **Clone repositori ini** ke dalam folder `htdocs` (XAMPP) atau `www` (Laragon):
+   ```bash
+   git clone https://github.com
+   ```
+2. **Import Database:**
+   * Buka `http://localhost/phpmyadmin`
+   * Buat database baru (misalnya `rifa_collection`)
+   * Import file `.sql` yang tersedia di dalam folder proyek.
+3. **Konfigurasi Koneksi:**
+   * Sesuaikan `base_url` pada `application/config/config.php`.
+   * Sesuaikan nama database, username, dan password pada `application/config/database.php`.
+4. **Jalankan Aplikasi:**
+   * Buka browser dan akses `http://localhost/rifa-collection`
 
-Please see the `license
-agreement <https://github.com/bcit-ci/CodeIgniter/blob/develop/user_guide_src/source/license.rst>`_.
-
-*********
-Resources
-*********
-
--  `User Guide <https://codeigniter.com/docs>`_
--  `Contributing Guide <https://github.com/bcit-ci/CodeIgniter/blob/develop/contributing.md>`_
--  `Language File Translations <https://github.com/bcit-ci/codeigniter3-translations>`_
--  `Community Forums <http://forum.codeigniter.com/>`_
--  `Community Wiki <https://github.com/bcit-ci/CodeIgniter/wiki>`_
--  `Community Slack Channel <https://codeigniterchat.slack.com>`_
-
-Report security issues to our `Security Panel <mailto:security@codeigniter.com>`_
-or via our `page on HackerOne <https://hackerone.com/codeigniter>`_, thank you.
-
-***************
-Acknowledgement
-***************
-
-The CodeIgniter team would like to thank EllisLab, all the
-contributors to the CodeIgniter project and you, the CodeIgniter user.
+---
+*Dikembangkan sebagai bagian dari penelitian skripsi penerapan Algoritma Apriori pada Sistem Web Adaptif Rifa Collection.*
